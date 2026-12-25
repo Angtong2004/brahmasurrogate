@@ -1,0 +1,8 @@
+# BrahmaSurrogate GPU Environment (.venv-gpu, Python 3.12)
+# Install PyTorch CUDA wheel first:
+#   python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+numpy>=2.0
+tifffile>=2025.0
+imagecodecs>=2025.0
+matplotlib>=3.9
+pillow>=10.0

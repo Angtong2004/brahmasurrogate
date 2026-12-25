@@ -1,0 +1,23 @@
+# Virtual environments
+.venv/
+.venv-gpu/
+__pycache__/
+*.pyc
+
+# Large raw/processed rasters & checkpoints (keep small JSON summaries & plots tracked)
+data/raw/**/*.tif
+data/processed/**/*.npy
+models/**/*.pt
+app/**/*.tif
+*.tif
+*.npy
+*.pt
+*.pth
+
+# Legacy empty nested dir
+src/data/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
